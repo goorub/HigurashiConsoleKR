@@ -2,7 +2,8 @@
 
 ## 진행도
 
-<img width="677" height="533" alt="image" src="https://github.com/user-attachments/assets/db3884be-c215-4dbe-a12f-c6401e070e36" />
+<img width="697" height="527" alt="1790081399" src="https://github.com/user-attachments/assets/430fc107-b03c-4cf3-a10c-59dee141fde2" />
+
 
 
 ## 설치 방법
