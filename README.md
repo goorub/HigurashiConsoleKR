@@ -2,9 +2,9 @@
 
 ## 진행도
 
-<img width="697" height="527" alt="1790081399" src="https://github.com/user-attachments/assets/430fc107-b03c-4cf3-a10c-59dee141fde2" />
+<img width="680" height="532" alt="progress" src="https://github.com/user-attachments/assets/6aacbf85-cb7e-4e1a-aa5b-32d4ea7fe912" />
 
-
+ 
 
 ## 설치 방법
 [링크](https://github.com/goorub/HigurashiConsoleKR/blob/main/installation.md) 를 참고하세요.
