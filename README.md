@@ -1,8 +1,8 @@
 # 쓰르라미 울 적에 콘솔 버전 한국어 패치
 
 ## 진행도
-
-<img width="680" height="532" alt="progress" src="https://github.com/user-attachments/assets/6aacbf85-cb7e-4e1a-aa5b-32d4ea7fe912" />
+ 
+<img width="688" height="529" alt="image" src="https://github.com/user-attachments/assets/02adafd3-536d-4790-936e-3715c08f9fed" /> 
 
  
 
